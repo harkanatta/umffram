@@ -64,6 +64,8 @@ Eftir 1940 tóku leiklist og íþróttir að setja æ meiri svip á starfið. Le
 
 Að lokum fór Lárus yfir íþróttaafrekin. Fram átti tvö blómaskeið í frjálsum íþróttum, á árunum 1950–1960 og 1970–1990, og um tíma átti félagið þrjá keppendur í landsliði Íslands. Hann nefndi sérstaklega Guðbjörgu Gylfadóttur, sem árið 1992 setti Íslandsmet í kúluvarpi þegar hún kastaði 16,33 metra, met sem stóð árum saman. Í knattspyrnu varð Fram héraðsmeistari fimm ár í röð, 1977–1981.
 
+Á meðan á veislunni stóð rúlluðu um 1000 ljósmyndir ásamt lýsingum á tjaldi í salnum. Myndirnar voru teknar saman af Ljósmyndavef Skagastrandar og úr einkasafni. Myndunum frá [Ljósmyndasafni Skagastrandar](https://ljosmyndasafn.skagastrond.is/) fylgja góðar lýsingar, en Ólafur Bernódusson hefur unnið að safninu í mörg ár.
+
 <figure style="margin:1rem 0;">
 <img src="/images/gallery/2026/afmaeli-14.jpg" alt="Gestir á öllum aldri í salnum í Fellsborg" style="width:100%;border-radius:10px;">
 <figcaption style="font-size:13px;color:#777;margin-top:4px;">Rétt rúmlega 100 gestir mættu í Fellsborg.</figcaption>
