@@ -6,7 +6,7 @@ featured_image = "/images/gallery/2026/afmaeli-08.jpg"
 description = "Rétt rúmlega 100 gestir fögnuðu 100 ára afmæli Ungmennafélagsins Fram í Fellsborg sunnudaginn 29. nóvember. Lárus Ægir Guðmundsson var gerður að heiðursfélaga og knattspyrnukonurnar Birgitta Rún Finnbogadóttir og Elísa Bríet Björnsdóttir heiðraðar."
 +++
 
-Í tilefni af 100 ára afmæli Ungmennafélagsins Fram á Skagaströnd var blásið til veislu í félagsheimilinu Fellsborg sunnudaginn 29. nóvember. Stjórn félagsins bauð bæjarbúum og öllum sem styðja félagið eða tengjast því til samverustundar með ræðuhöldum og veitingum. Rétt rúmlega 100 gestir mættu, aðallega Skagstrendingar.
+Í tilefni af 100 ára afmæli Ungmennafélagsins Fram á Skagaströnd var blásið til veislu í félagsheimilinu Fellsborg sunnudaginn 29. nóvember. Stjórn félagsins bauð bæjarbúum og öllum sem styðja félagið eða tengjast því til samverustundar með ræðuhöldum og veitingum. Rétt rúmlega 100 gestir mættu.
 
 <!--more-->
 
