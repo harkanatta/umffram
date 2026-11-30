@@ -83,3 +83,5 @@ Stjórn Ungmennafélagsins Fram þakkar öllum sem mættu og fögnuðu með okku
 <figcaption style="font-size:13px;color:#777;margin-top:4px;">Yngstu gestirnir voru fljótir að finna afmæliskökuna.</figcaption>
 </figure>
 </div>
+
+*Ljósmyndir: Ómar Bragi Stefánsson og Valtýr Sigurðsson.*
