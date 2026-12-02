@@ -15,7 +15,7 @@ description = "Rétt rúmlega 100 gestir fögnuðu 100 ára afmæli Ungmennafél
 <figcaption style="font-size:13px;color:#777;margin-top:4px;">Gestir gæddu sér á veitingum í Fellsborg.</figcaption>
 </figure>
 
-Góðir gestir heiðruðu samkomuna og gáfu henni hátíðlegri blæ. Frá Ungmennafélaginu Hvöt kom Greta Björg Lárusdóttir, frá UMFÍ komu svæðisfulltrúarnir Sigríður Inga Viggósdóttir og Ómar Bragi Stefánsson, og frá ÍSÍ kom Kári Mímisson. Ómar Bragi og Kári fluttu ávörp, sem og Ólafur Þór Ólafsson, sveitarstjóri Skagastrandar.
+Góðir gestir heiðruðu samkomuna og gáfu henni hátíðlegri blæ. Frá Ungmennafélaginu Hvöt kom Greta Björg Lárusdóttir, frá USAH kom Óli Jónas Valdemarsson, frá UMFÍ komu svæðisfulltrúarnir Sigríður Inga Viggósdóttir og Ómar Bragi Stefánsson, og frá ÍSÍ kom Kári Mímisson. Ómar Bragi og Kári fluttu ávörp, sem og Ólafur Þór Ólafsson, sveitarstjóri Skagastrandar.
 
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:1rem 0;">
 <figure style="margin:0;">
